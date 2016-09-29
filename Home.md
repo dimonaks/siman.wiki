@@ -1,5 +1,5 @@
 Welcome to the Siman wiki!
-#Installation
+[#Installation](Installation)
 
 #PDF manual
 - [Russian version](http://github.com/dimonaks/siman/blob/master/tutorials/Siman_russian_manual.pdf) 
