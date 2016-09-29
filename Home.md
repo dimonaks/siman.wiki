@@ -11,4 +11,4 @@ Welcome to the Siman wiki!
   
   - [DFT+U](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/dft_u.ipynb)
 
-  - [Occupation matrix control]()
+  - [Occupation matrix control](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/OMC.ipynb)
