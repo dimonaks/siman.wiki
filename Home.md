@@ -12,3 +12,5 @@ Welcome to the Siman wiki!
   - [DFT+U](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/dft_u.ipynb)
 
   - [Occupation matrix control](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/OMC.ipynb)
+
+  - [Working with CEE database](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/working_with_database.ipynb)
