@@ -7,7 +7,9 @@ Welcome to the Siman wiki!
 - [Russian version](http://github.com/dimonaks/siman/blob/master/tutorials/Siman_russian_manual.pdf) 
 
 # Tutorials
-  - [Adding new calculation](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/new_calc.ipynb) 
+  - [Making VASP calculations](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/create_vasp_calculation.ipynb) 
+
+  - [Adding new VASP calculation, old version](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/new_calc.ipynb) 
   
   - [DFT+U](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/dft_u.ipynb)
 
