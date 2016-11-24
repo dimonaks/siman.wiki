@@ -4,6 +4,6 @@
     and unpack into your folder, for example *'C:/programms/siman-vX.X'*
 - Download SSHTools from http://zhugayevych.me/python/SSHTools/SSHTools.zip and unpack into *'C:/programms/SSHTools'*
 - For additional functionality you need to install [pymatgen](http://pymatgen.org/) and [ase](https://wiki.fysik.dtu.dk/ase/) using the following commands:
-        pip install pymatgen
-        pip install ase
+        - pip install pymatgen
+        - pip install ase
     
