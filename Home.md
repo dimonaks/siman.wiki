@@ -4,7 +4,7 @@ Welcome to the Siman wiki!
 - [Installation](Installation)
 
 
-# Tutorials
+### Tutorials
   - [Making VASP calculations](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/create_vasp_calculation.ipynb) 
 
   - [Adding new VASP calculation, old version](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/new_calc.ipynb) 
