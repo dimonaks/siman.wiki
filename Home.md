@@ -3,8 +3,6 @@ Welcome to the Siman wiki!
 - [Home](Home)
 - [Installation](Installation)
 
-#PDF manual
-- [Russian version](http://github.com/dimonaks/siman/blob/master/tutorials/Siman_russian_manual.pdf) 
 
 # Tutorials
   - [Making VASP calculations](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/create_vasp_calculation.ipynb) 
@@ -16,3 +14,6 @@ Welcome to the Siman wiki!
   - [Occupation matrix control](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/OMC.ipynb)
 
   - [Working with CEE database](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/working_with_database.ipynb)
+
+###PDF manual - deprecated, but useful for understanding
+- [Russian version](http://github.com/dimonaks/siman/blob/master/tutorials/Siman_russian_manual.pdf) 
