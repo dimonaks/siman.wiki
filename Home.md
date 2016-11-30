@@ -7,6 +7,8 @@ Welcome to the Siman wiki!
 ### Tutorials
   - [Making VASP calculations](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/create_vasp_calculation.ipynb) 
 
+  - [DOS calculation](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/dos.ipynb) 
+
   - [Adding new VASP calculation, old version](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/new_calc.ipynb) 
   
   - [DFT+U](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/dft_u.ipynb)
