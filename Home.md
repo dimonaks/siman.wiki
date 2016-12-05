@@ -5,6 +5,8 @@ Welcome to the Siman wiki!
 
 
 ### Tutorials
+  - [Create supercells](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/supercell.ipynb) 
+
   - [Making VASP calculations](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/create_vasp_calculation.ipynb) 
 
   - [DOS calculation](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/dos.ipynb) 
