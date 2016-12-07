@@ -5,6 +5,8 @@ Welcome to the Siman wiki!
 
 
 ### Tutorials
+  - [Create deintercalated structure](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/deintercalate.ipynb) 
+
   - [Create supercells](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/supercells.ipynb) 
 
   - [Making VASP calculations](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/create_vasp_calculation.ipynb) 
