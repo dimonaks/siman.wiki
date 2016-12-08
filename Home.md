@@ -5,6 +5,9 @@ Welcome to the Siman wiki!
 
 
 ### Tutorials
+
+  - [Calculate migration barriers](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/neb.ipynb) 
+
   - [Create deintercalated structure](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/deintercalate.ipynb) 
 
   - [Create supercells](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/supercells.ipynb) 
