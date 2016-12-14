@@ -8,6 +8,7 @@ Welcome to the Siman wiki!
 
   - [1. Making VASP calculations](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/create_vasp_calculation.ipynb) 
 
+
   - [2. Create supercells](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/supercells.ipynb) 
 
   - [3. DOS calculation](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/dos.ipynb) 
@@ -19,6 +20,7 @@ Welcome to the Siman wiki!
   - [6. Calculate migration barriers](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/neb.ipynb) 
 
 
+  - [Choosing k-points](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/kpoints.ipynb) 
 
 
 
