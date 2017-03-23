@@ -22,6 +22,7 @@ Welcome to the Siman wiki!
 
   - [Choosing k-points](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/kpoints.ipynb) 
 
+  - [Reading xyz files](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/read_xyz.ipynb) 
 
 
   - [Working with CEE database](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/working_with_database.ipynb)
