@@ -19,7 +19,8 @@ Welcome to the Siman wiki!
 
   - [6. Calculate migration barriers](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/neb.ipynb) 
 
-
+  - [Changing calculation parameters](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/creating_sets.ipynb) 
+ 
   - [Choosing k-points](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/kpoints.ipynb) 
 
   - [Reading xyz files](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/read_xyz.ipynb) 
