@@ -1,6 +1,6 @@
 Welcome to the Siman wiki!
 
-##Content
+## Content
 
 - [Home](Home)
 - [Installation](Installation)
