@@ -1,8 +1,10 @@
 Welcome to the Siman wiki!
+
 ##Content
+
 - [Home](Home)
 - [Installation](Installation)
-
+- [Configuration](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/Configure.ipynb)
 
 ### Tutorials
 
