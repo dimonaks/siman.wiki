@@ -38,5 +38,5 @@ Welcome to the Siman wiki!
   - [Occupation matrix control](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/OMC.ipynb)
 
 
-###PDF manual - deprecated, but useful for understanding
+### PDF manual - deprecated, but useful for understanding
 - [Russian version](http://github.com/dimonaks/siman/blob/master/tutorials/Siman_russian_manual.pdf) 
