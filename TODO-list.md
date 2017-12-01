@@ -1,0 +1,1 @@
+- Implement some user and machine specific variables that contain path to project_conf.py
