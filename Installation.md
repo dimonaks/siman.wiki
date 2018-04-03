@@ -3,8 +3,8 @@
 - Install numpy and matplotlib packages
 
 - Install [paramiko](http://www.paramiko.org/) package by running in command line *pip install paramiko*
-- Download latest siman package from https://github.com/dimonaks/siman/releases
-    and unpack into your folder, for example *'C:/programms/siman-vX.X'*
+- Download latest siman package from https://github.com/dimonaks/siman/archive/master.zip
+    and unpack into your folder, for example *'C:/programs/siman'*
 
 - For additional functionality you need to install [pymatgen](http://pymatgen.org/) and [ase](https://wiki.fysik.dtu.dk/ase/) using the following commands:
 
