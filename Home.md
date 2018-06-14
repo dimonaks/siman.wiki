@@ -5,7 +5,7 @@ Welcome to the Siman wiki!
 - [Home](Home)
 - [Installation](Installation)
 - [Configuration](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/Configure.ipynb)
-
+- [Faq](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/faq.ipynb)
 ### Tutorials
 
   - [1. Making VASP calculations](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/create_vasp_calculation.ipynb) 
