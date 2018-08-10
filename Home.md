@@ -26,7 +26,10 @@ Welcome to the Siman wiki!
   - [Reading xyz files](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/read_xyz.ipynb) 
 
 #### Advanced calculations
-  - [Calculate migration barriers](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/neb.ipynb) 
+  - [Calculate migration barriers with add_neb](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/neb.ipynb) 
+  - [Advanced wrapper, beta]
+(http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/calc_barriers_subroutine.ipynb)
+
   - [Occupation matrix control](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/OMC.ipynb)
 
 #### Specific for Li-ion cathode materials
