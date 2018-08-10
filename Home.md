@@ -27,8 +27,7 @@ Welcome to the Siman wiki!
 
 #### Advanced calculations
   - [Calculate migration barriers](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/neb.ipynb) 
-  - [Wrapper for migration barriers beta]
-(http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/calc_barriers_subroutine.ipynb)
+  - [Wrapper for migration barriers beta](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/calc_barriers_subroutine.ipynb)
 
   - [Occupation matrix control](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/OMC.ipynb)
 
