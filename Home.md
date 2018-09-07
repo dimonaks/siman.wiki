@@ -8,7 +8,7 @@ Welcome to the Siman wiki!
 - [Faq](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/FAQ.ipynb)
 ### Tutorials
 #### General
-  - [1. Making VASP calculations](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/create_vasp_calculation.ipynb) 
+  - [1. Making VASP calculations including optimization of lattice constants](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/create_vasp_calculation.ipynb) 
 
   - [2. Create supercells](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/supercells.ipynb) 
 
