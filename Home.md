@@ -1,4 +1,4 @@
-Welcome to the Siman wiki!
+SIMAN documentation, makes DFT calculation easy
 
 ## Content
 
