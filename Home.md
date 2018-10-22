@@ -1,5 +1,5 @@
 SIMAN documentation, makes DFT calculation easy
-
+https://doi.org/10.1016/j.commatsci.2018.07.057
 ## Content
 
 - [Home](Home)
