@@ -8,6 +8,6 @@
 # Installation from source for experts
 - Install python3 and numpy
 - Download latest siman package from https://github.com/dimonaks/siman/archive/master.zip
-    and unpack into your folder, for example *'C:/programs/siman'*
+    and unpack into your folder
 - Inside the folder run sudo pip3 install . or just add path to package in your python project
-- For full functionality install matplotlib, [paramiko](http://www.paramiko.org/), [pymatgen](http://pymatgen.org/), [ase](https://wiki.fysik.dtu.dk/ase/), six, tabulate, pandas, scipy
+- For full functionality install dependencies: matplotlib, [paramiko](http://www.paramiko.org/), [pymatgen](http://pymatgen.org/), [ase](https://wiki.fysik.dtu.dk/ase/), six, tabulate, pandas, scipy
