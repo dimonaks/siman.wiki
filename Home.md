@@ -1,7 +1,7 @@
 SIMAN documentation, makes DFT calculation easy  
 https://siman.readthedocs.io/en/latest/ - Autodoc  
 https://pypi.org/project/siman/  - install with pip  
-[Aksyonov et. al, Understanding migration barriers for monovalent ion insertion in transition metal oxide and phosphate based cathode materials: A DFT study, Comp. Mat. Sci. 154, 449-458, 2018](https://doi.org/10.1016/j.commatsci.2018.07.057)  - describing paper  
+Aksyonov et. al, Understanding migration barriers for monovalent ion insertion in transition metal oxide and phosphate based cathode materials: A DFT study, [Comp. Mat. Sci. 154, 449-458, 2018](https://doi.org/10.1016/j.commatsci.2018.07.057)  
 ## Content
 
 - [Home](Home)
