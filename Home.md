@@ -1,7 +1,7 @@
 SIMAN documentation, makes DFT calculation easy  
 https://siman.readthedocs.io/en/latest/ - Autodoc  
 https://pypi.org/project/siman/  - install with pip
-https://doi.org/10.1016/j.commatsci.2018.07.057  - paper
+https://doi.org/10.1016/j.commatsci.2018.07.057  - describing paper  
 ## Content
 
 - [Home](Home)
