@@ -1,7 +1,6 @@
 SIMAN documentation, makes DFT calculation easy
-
-https://siman.readthedocs.io/en/latest/
-https://doi.org/10.1016/j.commatsci.2018.07.057
+ https://siman.readthedocs.io/en/latest/
+ https://doi.org/10.1016/j.commatsci.2018.07.057
 ## Content
 
 - [Home](Home)
