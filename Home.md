@@ -20,6 +20,20 @@ Aksyonov et. al, *Understanding migration barriers for monovalent ion insertion 
 
   - [5. Bader charges calculation](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/bader.ipynb) 
 
+
+#### Advanced calculations
+  - [6. Calculate migration barriers](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/neb.ipynb) 
+  - [7. Wrapper for migration barriers (beta)](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/calc_barriers_subroutine.ipynb)
+
+  - [8. Occupation matrix control](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/OMC.ipynb)
+
+- [9. Reconstruction of surface with Monte-Carlo method]
+(https://github.com/dimonaks/siman/blob/simanaks/tutorials/surface_MC.ipynb)
+
+#### Specific for Li-ion cathode materials
+  - [Create deintercalated structure](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/deintercalate.ipynb) 
+
+
 #### Additional control of siman
   - [Changing calculation parameters](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/creating_sets.ipynb) 
  
@@ -27,14 +41,8 @@ Aksyonov et. al, *Understanding migration barriers for monovalent ion insertion 
 
   - [Reading xyz files](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/read_xyz.ipynb) 
 
-#### Advanced calculations
-  - [Calculate migration barriers](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/neb.ipynb) 
-  - [Wrapper for migration barriers beta](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/calc_barriers_subroutine.ipynb)
 
-  - [Occupation matrix control](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/OMC.ipynb)
 
-#### Specific for Li-ion cathode materials
-  - [Create deintercalated structure](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/deintercalate.ipynb) 
 
 #### Currently relevant only for Skoltech users
   - [Working with CEE database](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/working_with_database.ipynb)
