@@ -27,8 +27,7 @@ Aksyonov et. al, *Understanding migration barriers for monovalent ion insertion 
 
   - [8. Occupation matrix control](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/OMC.ipynb)
 
-- [9. Reconstruction of surface with Monte-Carlo method]
-(https://github.com/dimonaks/siman/blob/simanaks/tutorials/surface_MC.ipynb)
+  - [9. Reconstruction of surface with Monte-Carlo method](https://github.com/dimonaks/siman/blob/simanaks/tutorials/surface_MC.ipynb)
 
 #### Specific for Li-ion cathode materials
   - [Create deintercalated structure](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/deintercalate.ipynb) 
