@@ -1,7 +1,7 @@
 # For Windows Users
 - Install [Anaconda](https://www.continuum.io/downloads).
 - Run in command line *pip3 install siman*
-# For Linux Users
+# For Linux and Mac Users
 - Run in command line *sudo pip3 install siman*
 - If you want to use IPython Notebook you can install just [IPython](https://ipython.org/install.html) or [Jupyter Notebook](https://jupyter.readthedocs.io/en/latest/install.html)
 
