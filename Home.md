@@ -21,8 +21,7 @@ Aksyonov et. al, *Understanding migration barriers for monovalent ion insertion 
   - [5. Bader charges calculation](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/bader.ipynb) 
 
 #### Geometrical
-- [Build surfaces]
-(http://nbviewer.jupyter.org/github/dimonaks/siman/blob/simanaks/tutorials/surfaces.ipynb)
+- [Build surfaces](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/simanaks/tutorials/surfaces.ipynb)
 
 #### Advanced calculations
   - [6. Calculate migration barriers](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/neb.ipynb) 
