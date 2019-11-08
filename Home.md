@@ -45,7 +45,8 @@ Aksyonov et. al, *Understanding migration barriers for monovalent ion insertion 
   - [Reading xyz files](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/read_xyz.ipynb) 
 
 
-
+#### Drafts
+  - [Plotting DOS grids](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/simanaks/tutorials/DOS_grid.ipynb)
 
 #### Currently relevant only for Skoltech users
   - [Working with CEE database](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/working_with_database.ipynb)
