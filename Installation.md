@@ -5,7 +5,9 @@
 - Run in command line *sudo pip3 install siman*
 - If you want to use IPython Notebook you can install just [IPython](https://ipython.org/install.html) or [Jupyter Notebook](https://jupyter.readthedocs.io/en/latest/install.html)
 
+
 # Additional packages 
+for add_neb() and void search you may need to compile C++ file findpores.cpp with make_findpores in Siman folder
 
 sudo pip3 install adjustText - required for fit_and_plot() extension
 
