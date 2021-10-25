@@ -8,7 +8,7 @@ Aksyonov et. al, *Understanding migration barriers for monovalent ion insertion 
 - [Installation](Installation)
 - [Configuration](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/Configure.ipynb)
 - [Faq](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/FAQ.ipynb)
-- [Configuration_parameters](Configuration_parameters)
+- [Configuration parameters](Configuration_parameters)
 
 ### Tutorials
 #### General
