@@ -8,6 +8,8 @@ Aksyonov et. al, *Understanding migration barriers for monovalent ion insertion 
 - [Installation](Installation)
 - [Configuration](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/Configure.ipynb)
 - [Faq](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/FAQ.ipynb)
+- [Configuration parameters](Configuration parameters)
+
 ### Tutorials
 #### General
   - [1. Making VASP calculations including optimization of lattice constants](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/create_vasp_calculation.ipynb) 
