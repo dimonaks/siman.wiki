@@ -27,7 +27,7 @@ RETURN:
 
 AUTHOR:
 
-    Vasya Puşkin
+    Vasya Pupkin
 
 TODO:
     
