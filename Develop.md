@@ -25,6 +25,10 @@ RETURN:
     
     None
 
+AUTHOR:
+
+    Vasya Puşkin
+
 TODO:
     
     Improve something
