@@ -1,3 +1,5 @@
+# Format used for description of functions and classes
+
 The function is used to prepare KPOINTS using the "VASPKIT" package
      
 INPUT:
