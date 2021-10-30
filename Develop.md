@@ -1,6 +1,6 @@
-# Format used for description of functions and classes
+Format used for description of functions and classes
 
-Use Markdown. Below is the example of function description.
+Use reStructuredText. Below is the example of function description.
 
 """
 
@@ -9,8 +9,8 @@ The function is used to prepare KPOINTS using the "VASPKIT" package
 INPUT:
 
     - type_calc (str) - quantity, which is calculated 
-        "calc1" - calculation 1
-        "calc2" = calculation 2
+        - "calc1" - calculation 1
+        - "calc2" - calculation 2
     - type_lattice (str) - one of common lattices such as bcc, fcc, hcp etc.
     - poscar (str) - POSCAR file with structure, for which the KPOINTS file is built
     - list_kpoints (list of float) - list of additional kpoints to add into the KPOINTS file with zero weights;
