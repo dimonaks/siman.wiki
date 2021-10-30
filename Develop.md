@@ -1,7 +1,8 @@
 # Format used for description of functions and classes
 
-Use Markdown. Below is example of function description
+Use Markdown. Below is example of function description.
 
+"""
 The function is used to prepare KPOINTS using the "VASPKIT" package
      
 INPUT:
@@ -16,14 +17,15 @@ INPUT:
                                          the coordinates of points in the reciprocal space, "label" is the name of the point
                                          These two points determine the direction in the reciprocal space.
 
-SOURCE:
-    
-     For more details see:
-     https://vaspkit.com/tutorials.html#effective-mass 
 
 RETURN:        
     
     None
+
+SOURCE:
+    
+     For more details see:
+     https://vaspkit.com/tutorials.html#effective-mass 
 
 AUTHOR:
 
@@ -32,3 +34,4 @@ AUTHOR:
 TODO:
     
     Improve something
+"""
