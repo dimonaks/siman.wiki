@@ -1,6 +1,6 @@
 Format used for description of functions and classes
 
-Use reStructuredText. Below is the example of function description.
+Use reStructuredText format. Below is the example of function description.
 
 """
 
