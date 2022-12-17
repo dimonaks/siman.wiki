@@ -35,6 +35,8 @@ Aksyonov et. al, *Understanding migration barriers for monovalent ion insertion 
 
   - [9. Reconstruction of surface with Monte-Carlo method](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/simanaks/tutorials/surface_MC.ipynb)
 
+  - [10. Migration of small polarons](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/simanaks/tutorials/polaron.ipynb)
+
 #### Specific for Li-ion cathode materials
   - [Create deintercalated structure](http://nbviewer.jupyter.org/github/dimonaks/siman/blob/master/tutorials/deintercalate.ipynb) 
 
