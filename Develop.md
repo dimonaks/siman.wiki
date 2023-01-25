@@ -22,6 +22,7 @@ INPUT:
 RETURN:        
     
     None
+    n (int) - result of calculation
 
 SOURCE:
     
@@ -35,4 +36,10 @@ AUTHOR:
 TODO:
     
     Improve something
+
+   
+
+
+
+
 """
