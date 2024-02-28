@@ -37,9 +37,9 @@ TODO:
     
     Improve something
 
-   
-
-
-
-
 """
+
+
+Name conventions:
+
+filename - name of file
