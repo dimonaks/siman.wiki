@@ -1,4 +1,7 @@
-Format used for description of functions and classes
+# Please for new code starting from May 17th 2024 use PEP 8 style guide, using https://pypi.org/project/autopep8/
+
+
+# Format used for description of functions and classes
 
 Use reStructuredText format. Below is the example of function description.
 
